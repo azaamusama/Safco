@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Checkout</title>
+
+</head>
+<body style="background:#F2F4F7;display:flex;flex-direction:column;align-items:center">
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<style>
+body{margin:0;font-family:Roboto,-apple-system,Helvetica,Arial,sans-serif;color:#101828}
+a{color:#3563AE}a:hover{color:#087647}
+input::placeholder{color:#667085}
+input:focus,textarea:focus{outline:none}
+a:focus-visible,button:focus-visible{outline:none;box-shadow:0 0 0 4px #D2EBE7}
+label:focus-within{box-shadow:inset 0 0 0 1.5px #3563AE,0 0 0 4px #D2EBE7}
+</style>
+</helmet>
+<div style="position:sticky;top:0;z-index:99;height:44px;background:#101828;color:#fff;display:flex;align-items:center;gap:14px;padding:0 14px;font:400 13px Roboto,sans-serif">
+<a href="./index.html" style="color:#fff;text-decoration:none;font-weight:500">&#8592; All screens</a><span style="color:#98A2B3">17 Checkout</span></div><div style="width:390px;height:2780px;background:#fff;display:flex;flex-direction:column;box-sizing:border-box;overflow:hidden">
+<header style="display:flex;align-items:center;gap:4px;padding:6px 8px;box-shadow:inset 0 -1px 0 #EAECF0;flex:none">
+<a href="Cart.html" aria-label="Back" style="width:44px;height:44px;flex:none;display:flex;align-items:center;justify-content:center;color:#344054;text-decoration:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></a>
+<h1 style="flex:1;min-width:0;margin:0;font:700 17px/24px Roboto,sans-serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">Checkout</h1>
+<span style="width:44px;flex:none"></span></header><div style="flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column"><div style="padding:16px 16px 24px;display:flex;flex-direction:column;gap:16px;background:#F9FAFB">
+<section style="border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;padding:16px;display:flex;flex-direction:column;gap:12px;background:#fff">
+<h2 style="margin:0;font:700 16px/22px Roboto,sans-serif">Shipping Address</h2>
+<address style="font-style:normal;font-size:13px;line-height:19px;color:#344054">Hadia Khalid<br>Hadia new<br>10 PENNYCRESS RD<br>SCITUATE, Massachusetts, 02066<br>United States<br>T: 111-111-1111</address><div style="display:flex;flex-direction:column;gap:10px;align-items:stretch">
+<button style="height:40px;border:0;border-radius:8px;background:#F2F4F7;color:#344054;font:500 13px Roboto,sans-serif">Change Address</button>
+<span style="font-size:12px;line-height:18px;color:#475467;text-align:center">OR</span>
+<a href="Checkout.html" style="font-size:13px;font-weight:500;text-decoration:none;text-align:center">Add New Address Information</a></div></section>
+<section style="border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;padding:16px;display:flex;flex-direction:column;gap:12px;background:#fff">
+<h2 style="margin:0;font:700 16px/22px Roboto,sans-serif">Billing Address</h2>
+<address style="font-style:normal;font-size:13px;line-height:19px;color:#344054">Hadia Khalid-edit<br>1600 LOUISIANA ST<br>edit billing2<br>HOUSTON, Texas, 77002<br>United States<br>T: 888-888-8888</address></section>
+<section style="border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;padding:16px;display:flex;flex-direction:column;gap:10px;background:#fff">
+<h2 style="margin:0;font:700 16px/22px Roboto,sans-serif">Shipping Method</h2>
+<label style="display:flex;align-items:center;gap:10px;min-height:56px;padding:0 14px;border-radius:8px;background:#F8FCFA;box-shadow:inset 0 0 0 1.5px #3563AE">
+<span style="width:20px;height:20px;flex:none;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 6px #3563AE"></span><input type="radio" aria-label="Free Standard Shipping" style="position:absolute;opacity:0;width:0;height:0">
+<span style="flex:1;min-width:0;font-size:14px;line-height:20px;font-weight:500;color:#101828">Free Standard Shipping</span><span style="font-size:13px;line-height:18px;color:#475467;font-variant-numeric:tabular-nums">$0.00</span><span style="width:20px;height:20px;flex:none;border-radius:10px;background:#3563AE;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span></label><label style="display:flex;align-items:center;gap:10px;min-height:56px;padding:0 14px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px #D0D5DD">
+<span style="width:20px;height:20px;flex:none;border-radius:10px;box-shadow:inset 0 0 0 1px #D0D5DD;background:#fff"></span><input type="radio" aria-label="Next Day Air Shipping" style="position:absolute;opacity:0;width:0;height:0">
+<span style="flex:1;min-width:0;font-size:14px;line-height:20px;font-weight:500;color:#101828">Next Day Air Shipping</span><span style="font-size:13px;line-height:18px;color:#475467;font-variant-numeric:tabular-nums">We'll Call You</span></label><label style="display:flex;align-items:center;gap:10px;min-height:56px;padding:0 14px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px #D0D5DD">
+<span style="width:20px;height:20px;flex:none;border-radius:10px;box-shadow:inset 0 0 0 1px #D0D5DD;background:#fff"></span><input type="radio" aria-label="2nd Day Air Shipping" style="position:absolute;opacity:0;width:0;height:0">
+<span style="flex:1;min-width:0;font-size:14px;line-height:20px;font-weight:500;color:#101828">2nd Day Air Shipping</span><span style="font-size:13px;line-height:18px;color:#475467;font-variant-numeric:tabular-nums">We'll Call You</span></label></section>
+<section style="border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;padding:16px;display:flex;flex-direction:column;gap:12px;background:#fff">
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:14px;line-height:20px;font-weight:500;color:#344054">Person Placing Order<span style="color:#D92D20"> *</span></span>
+<label style="display:flex;align-items:center;height:46px;box-sizing:border-box;padding:0 12px;border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD,0 1px 2px rgba(16,24,40,.05)"><input aria-label="Person Placing Order" value="t1" style="flex:1;min-width:0;border:0;outline:0;background:none;font:400 14px Roboto,sans-serif;color:#101828"></label></div>
+<div style="display:flex;align-items:center;gap:10px;min-height:52px;padding:0 14px;border-radius:8px;background:#F8FCFA;box-shadow:inset 0 0 0 1.5px #3563AE">
+<span style="width:20px;height:20px;flex:none;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 6px #3563AE"></span>
+<span style="flex:1;font-size:14px;font-weight:500">t1</span>
+<button style="height:40px;border:0;background:none;color:#B42318;font:500 13px Roboto,sans-serif;padding:0">Delete</button></div>
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:14px;line-height:20px;font-weight:500;color:#344054">Order Comment <span style="color:#475467;font-weight:400">(optional)</span></span>
+<div style="height:88px;border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;padding:10px 12px;font-size:14px;line-height:20px;color:#667085;box-sizing:border-box">Enter comments</div></div></section>
+<section style="border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;padding:16px;display:flex;flex-direction:column;gap:10px;background:#fff">
+<h2 style="margin:0;font:700 16px/22px Roboto,sans-serif">Choose Payment Method</h2>
+<a href="Payment.html" style="text-decoration:none"><label style="display:flex;align-items:center;gap:10px;min-height:56px;padding:0 14px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px #D0D5DD">
+<span style="width:20px;height:20px;flex:none;border-radius:10px;box-shadow:inset 0 0 0 1px #D0D5DD;background:#fff"></span><input type="radio" aria-label="Credit Card" style="position:absolute;opacity:0;width:0;height:0">
+<span style="flex:1;min-width:0;font-size:14px;line-height:20px;font-weight:500;color:#101828">Credit Card</span></label></a>
+<a href="Payment.html" style="text-decoration:none"><label style="display:flex;align-items:center;gap:10px;min-height:56px;padding:0 14px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px #D0D5DD">
+<span style="width:20px;height:20px;flex:none;border-radius:10px;box-shadow:inset 0 0 0 1px #D0D5DD;background:#fff"></span><input type="radio" aria-label="Bank Account (eCheck)" style="position:absolute;opacity:0;width:0;height:0">
+<span style="flex:1;min-width:0;font-size:14px;line-height:20px;font-weight:500;color:#101828">Bank Account (eCheck)</span></label></a>
+<label style="display:flex;align-items:center;gap:10px;min-height:56px;padding:0 14px;border-radius:8px;background:#F8FCFA;box-shadow:inset 0 0 0 1.5px #3563AE">
+<span style="width:20px;height:20px;flex:none;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 6px #3563AE"></span><input type="radio" aria-label="Bill Me (Open Account)" style="position:absolute;opacity:0;width:0;height:0">
+<span style="flex:1;min-width:0;font-size:14px;line-height:20px;font-weight:500;color:#101828">Bill Me (Open Account)</span><span style="width:20px;height:20px;flex:none;border-radius:10px;background:#3563AE;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span></label></section>
+<section style="border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;padding:16px;display:flex;flex-direction:column;gap:12px;background:#fff">
+<div style="display:flex;justify-content:space-between;align-items:center"><h2 style="margin:0;font:700 16px/22px Roboto,sans-serif">Order Summary</h2>
+<span style="font-size:12px;line-height:18px;font-weight:500;color:#344054;background:#F2F4F7;border-radius:12px;padding:2px 10px">10 items</span></div>
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:13px;line-height:18px;font-weight:500;color:#027A48">Congratulations! You've reached Free Shipping!</span>
+<div style="display:flex;align-items:center;gap:8px"><div style="flex:1;height:8px;border-radius:4px;background:#087647"></div>
+<span style="width:20px;height:20px;flex:none;border-radius:10px;background:#087647;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span></div></div>
+<div style="display:flex;justify-content:space-between;font-size:14px;line-height:20px"><span style="color:#475467">Subtotal</span><span style="font-weight:500;font-variant-numeric:tabular-nums">$484.90</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;border-radius:6px;background:#EFF7F5;padding:8px 10px">
+<span style="display:flex;align-items:center;gap:6px;font-size:14px;line-height:20px;font-weight:500"><span style="color:#087647;display:flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><path d="M7.5 8h.01"/></svg></span>Discounts &amp; Promotions</span>
+<span style="display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:#027A48;font-variant-numeric:tabular-nums">-$96.98<span style="color:#475467;display:flex;transform:rotate(180deg)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></span></div>
+<div style="display:flex;justify-content:space-between;font-size:13px;line-height:18px;padding-left:10px"><span style="color:#475467">Free Gift (2)</span><span style="color:#027A48;font-weight:500;font-variant-numeric:tabular-nums">-$96.98</span></div>
+<div style="display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:20px"><span style="color:#475467">Shipping &amp; Handling (Free Standard Shipping)</span><span style="font-weight:500;font-variant-numeric:tabular-nums">$0.00</span></div>
+<div style="display:flex;justify-content:space-between;font-size:14px;line-height:20px"><span style="color:#475467">Tax</span><span style="font-weight:500;font-variant-numeric:tabular-nums">$0.00</span></div>
+<div style="display:flex;justify-content:space-between;font-size:14px;line-height:20px"><span style="color:#475467">Total Savings</span><span style="font-weight:500;color:#027A48;font-variant-numeric:tabular-nums">-$96.98</span></div>
+<div style="display:flex;justify-content:space-between;padding-top:12px;box-shadow:inset 0 1px 0 #EAECF0;font-size:16px;font-weight:700"><span>Grand Total</span><span style="font-variant-numeric:tabular-nums">$387.92</span></div>
+<div style="display:flex;gap:8px"><input aria-label="Discount code" placeholder="Enter discount code" style="flex:1;min-width:0;height:44px;box-sizing:border-box;padding:0 12px;border:0;border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;font:400 14px Roboto,sans-serif;outline:0">
+<button style="flex:none;height:44px;padding:0 18px;border:0;border-radius:8px;background:#F2F4F7;color:#344054;font:500 14px Roboto,sans-serif">Apply</button></div>
+<div style="display:flex;flex-direction:column;gap:8px;padding-top:12px;box-shadow:inset 0 1px 0 #EAECF0"><span style="font-size:13px;line-height:18px;font-weight:700">We Accept</span>
+<div style="display:flex;gap:8px"><div data-picture-slot="contain" style="width:44px;height:28px;border-radius:4px;box-shadow:inset 0 0 0 1px #EAECF0;background:#fff"></div><div data-picture-slot="contain" style="width:44px;height:28px;border-radius:4px;box-shadow:inset 0 0 0 1px #EAECF0;background:#fff"></div><div data-picture-slot="contain" style="width:44px;height:28px;border-radius:4px;box-shadow:inset 0 0 0 1px #EAECF0;background:#fff"></div><div data-picture-slot="contain" style="width:44px;height:28px;border-radius:4px;box-shadow:inset 0 0 0 1px #EAECF0;background:#fff"></div></div></div>
+<div style="display:flex;gap:8px;align-items:flex-start"><span style="color:#344054;flex:none;display:flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+<div style="display:flex;flex-direction:column"><span style="font-size:13px;line-height:18px;font-weight:700">Secure Checkout</span>
+<span style="font-size:12px;line-height:17px;color:#475467">Your financial and personal details are secure during every transaction.</span></div></div></section></div></div><div style="display:flex;align-items:center;gap:10px;padding:10px 16px;background:#fff;box-shadow:inset 0 1px 0 #EAECF0,0 -4px 10px -2px rgba(16,24,40,.08);flex:none"><div style="display:flex;flex-direction:column;flex:none"><span style="font-size:11px;line-height:15px;color:#475467">Grand Total</span>
+<span style="font-size:18px;line-height:22px;font-weight:700;font-variant-numeric:tabular-nums">$387.92</span></div>
+<a href="Checkout.html" style="flex:1;text-decoration:none;height:48px;border-radius:8px;background:#3563AE;color:#fff;font-weight:500;font-size:15px;display:flex;align-items:center;justify-content:center">Place Order</a></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":2780}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

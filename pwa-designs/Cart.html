@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shopping cart</title>
+
+</head>
+<body style="background:#F2F4F7;display:flex;flex-direction:column;align-items:center">
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<style>
+body{margin:0;font-family:Roboto,-apple-system,Helvetica,Arial,sans-serif;color:#101828}
+a{color:#3563AE}a:hover{color:#087647}
+input::placeholder{color:#667085}
+input:focus,textarea:focus{outline:none}
+a:focus-visible,button:focus-visible{outline:none;box-shadow:0 0 0 4px #D2EBE7}
+label:focus-within{box-shadow:inset 0 0 0 1.5px #3563AE,0 0 0 4px #D2EBE7}
+</style>
+</helmet>
+<div style="position:sticky;top:0;z-index:99;height:44px;background:#101828;color:#fff;display:flex;align-items:center;gap:14px;padding:0 14px;font:400 13px Roboto,sans-serif">
+<a href="./index.html" style="color:#fff;text-decoration:none;font-weight:500">&#8592; All screens</a><span style="color:#98A2B3">7 Shopping cart</span></div><div style="width:390px;height:2040px;background:#fff;display:flex;flex-direction:column;box-sizing:border-box;overflow:hidden">
+<div style="display:flex;align-items:center;justify-content:center;gap:16px;background:#F8FCFA;padding:6px 12px;font-size:11px;line-height:16px;color:#344054;flex:none;box-shadow:inset 0 -1px 0 #EAECF0">
+<span style="display:flex;align-items:center;gap:5px;color:#3563AE"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span style="color:#344054">(800) 621-2178</span></span>
+<span style="display:flex;align-items:center;gap:5px;color:#3563AE"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h2l2.4 11.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L20.5 7H5"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span style="color:#344054">Free shipping over $149</span></span></div><header style="display:flex;align-items:center;gap:4px;padding:6px 8px;box-shadow:inset 0 -1px 0 #EAECF0;flex:none">
+<a href="Main.html" aria-label="Back" style="width:44px;height:44px;flex:none;display:flex;align-items:center;justify-content:center;color:#344054;text-decoration:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></a>
+<h1 style="flex:1;min-width:0;margin:0;font:700 17px/24px Roboto,sans-serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">Shopping Cart</h1><span style="width:44px;flex:none"></span></header><div style="flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column">
+<div style="display:flex;gap:8px;padding:14px 16px;overflow-x:auto;scrollbar-width:none;flex:none">
+<button style="flex:none;height:36px;padding:0 14px;border:0;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px #D0D5DD;color:#344054;font:500 13px Roboto,sans-serif">Update Cart</button>
+<button style="flex:none;height:36px;padding:0 14px;border:0;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px #D0D5DD;color:#344054;font:500 13px Roboto,sans-serif">Remove Selected</button>
+<button style="flex:none;height:36px;padding:0 14px;border:0;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px #D0D5DD;color:#344054;font:500 13px Roboto,sans-serif">Clear Cart</button></div>
+<label style="display:flex;align-items:center;gap:10px;padding:0 16px 12px;font-size:13px;line-height:18px;font-weight:500;color:#344054;flex:none">
+<span style="width:20px;height:20px;flex:none;border-radius:4px;box-shadow:inset 0 0 0 1px #D0D5DD;background:#fff"></span>
+<input type="checkbox" aria-label="Select all items" style="position:absolute;opacity:0;width:0;height:0">Select all</label>
+<div style="display:flex;flex-direction:column;box-shadow:inset 0 -1px 0 #EAECF0">
+<div style="display:flex;gap:10px;padding:14px 16px">
+<span style="width:20px;height:20px;flex:none;margin-top:2px;border-radius:4px;box-shadow:inset 0 0 0 1px #D0D5DD;background:#fff"></span>
+<input type="checkbox" aria-label="Select Safco lidocaine 2% and epinephrine 1:100,000 (red) 50/box" style="position:absolute;opacity:0;width:0;height:0">
+<div data-picture-slot="contain" style="width:56px;height:56px;flex:none;background:#F2F4F7;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#475467">Photo</div>
+<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px">
+<div style="display:flex;gap:8px;align-items:flex-start"><a href="PdpLidocaine.html" style="flex:1;min-width:0;font-size:14px;line-height:19px;font-weight:700;color:#101828;text-decoration:none">Safco lidocaine 2% and epinephrine 1:100,000 (red) 50/box</a><span style="flex:none;font-size:11px;line-height:16px;font-weight:700;color:#B54708;background:#fff;border-radius:11px;padding:2px 9px;box-shadow:inset 0 0 0 1px #FEC84B">Promo</span></div>
+<span style="font-size:12px;line-height:17px;color:#667085">1020204</span>
+<span><span style="display:inline-flex;align-items:center;gap:4px;font-size:13px;line-height:18px;font-weight:500;color:#027A48">In stock<span style="display:flex;color:#027A48"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg></span></span></span>
+<div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px;gap:8px"><div style="display:flex;align-items:center;height:40px;flex:none;border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;overflow:hidden;background:#fff">
+<button aria-label="Decrease quantity" style="width:40px;height:40px;flex:none;border:0;background:none;color:#344054;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+<span style="min-width:40px;height:40px;box-sizing:border-box;padding:0 6px;flex:none;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:500;font-variant-numeric:tabular-nums;box-shadow:inset 1px 0 0 #D0D5DD,inset -1px 0 0 #D0D5DD">8</span>
+<button aria-label="Increase quantity" style="width:40px;height:40px;flex:none;border:0;background:none;color:#344054;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div>
+<span style="font-size:16px;line-height:22px;font-weight:700;font-variant-numeric:tabular-nums">$48.49</span>
+<button aria-label="Remove Safco lidocaine 2% and epinephrine 1:100,000 (red) 50/box" style="width:40px;height:40px;flex:none;border:0;border-radius:8px;background:#F9FAFB;box-shadow:inset 0 0 0 1px #EAECF0;color:#667085;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg></button></div></div></div>
+<div style="margin:0 16px 14px;border-radius:6px;background:#FFFAEB;box-shadow:inset 0 0 0 1px #FEC84B;padding:8px 10px;font-size:12px;line-height:17px;color:#B54708;font-weight:500">ALERT: You Need an active Dental Practitioner&#8217;s license to purchase this item</div></div>
+<div style="display:flex;flex-direction:column;box-shadow:inset 0 -1px 0 #EAECF0">
+<div style="display:flex;gap:10px;padding:14px 16px">
+<span style="width:20px;height:20px;flex:none;margin-top:2px;border-radius:4px;box-shadow:inset 0 0 0 1px #D0D5DD;background:#fff"></span>
+<input type="checkbox" aria-label="Select FREE - Safco lidocaine 2% and epinephrine 1:100,000 (red) 50/box" style="position:absolute;opacity:0;width:0;height:0">
+<div data-picture-slot="contain" style="width:56px;height:56px;flex:none;background:#F2F4F7;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#475467">Photo</div>
+<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px">
+<div style="display:flex;gap:8px;align-items:flex-start"><a href="PdpLidocaine.html" style="flex:1;min-width:0;font-size:14px;line-height:19px;font-weight:700;color:#101828;text-decoration:none">FREE - Safco lidocaine 2% and epinephrine 1:100,000 (red) 50/box</a><span style="flex:none;font-size:11px;line-height:16px;font-weight:700;color:#B54708;background:#fff;border-radius:11px;padding:2px 9px;box-shadow:inset 0 0 0 1px #FEC84B">Promo</span></div>
+<span style="font-size:12px;line-height:17px;color:#667085">1020204</span><span style="align-self:flex-start;font-size:11px;line-height:16px;font-weight:700;color:#101828;background:#fff;border-radius:11px;padding:2px 9px;box-shadow:inset 0 0 0 2px #3563AE">FREE!</span>
+<span><span style="display:inline-flex;align-items:center;gap:4px;font-size:13px;line-height:18px;font-weight:500;color:#027A48">In stock<span style="display:flex;color:#027A48"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg></span></span></span>
+<div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px;gap:8px"><div style="display:flex;align-items:center;height:40px;flex:none;border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;overflow:hidden;background:#fff">
+<button aria-label="Decrease quantity" disabled style="width:40px;height:40px;flex:none;border:0;background:none;color:#D0D5DD;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+<span style="min-width:40px;height:40px;box-sizing:border-box;padding:0 6px;flex:none;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:500;font-variant-numeric:tabular-nums;box-shadow:inset 1px 0 0 #D0D5DD,inset -1px 0 0 #D0D5DD">2</span>
+<button aria-label="Increase quantity" disabled style="width:40px;height:40px;flex:none;border:0;background:none;color:#D0D5DD;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div>
+<span style="font-size:16px;line-height:22px;font-weight:700;font-variant-numeric:tabular-nums;text-decoration:line-through">$48.49</span>
+<button aria-label="Remove FREE - Safco lidocaine 2% and epinephrine 1:100,000 (red) 50/box" style="width:40px;height:40px;flex:none;border:0;border-radius:8px;background:#F9FAFB;box-shadow:inset 0 0 0 1px #EAECF0;color:#667085;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg></button></div></div></div>
+<div style="margin:0 16px 14px;border-radius:6px;background:#FFFAEB;box-shadow:inset 0 0 0 1px #FEC84B;padding:8px 10px;font-size:12px;line-height:17px;color:#B54708;font-weight:500">ALERT: You Need an active Dental Practitioner&#8217;s license to purchase this item</div></div>
+<section style="margin:16px;border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;padding:16px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><h2 style="margin:0;font:700 17px/24px Roboto,sans-serif">Order Summary</h2>
+<span style="flex:none;font-size:12px;line-height:17px;font-weight:500;color:#344054;border-radius:12px;padding:3px 10px;box-shadow:inset 0 0 0 1px #D0D5DD">10 items</span></div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<span style="font-size:13px;line-height:18px;font-weight:500;color:#027A48">Congratulations! You've reached Free Shipping!</span>
+<div style="display:flex;align-items:center;gap:8px"><div style="flex:1;height:8px;border-radius:4px;background:#087647"></div>
+<span style="width:20px;height:20px;flex:none;border-radius:10px;background:#087647;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span></div></div>
+<div style="display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:20px"><span style="color:#475467;font-weight:400">Subtotal</span><span style="color:#101828;font-weight:500;font-variant-numeric:tabular-nums;text-align:right">$484.90</span></div>
+<div style="border-radius:8px;background:#F9FAFB;box-shadow:inset 0 0 0 1px #EAECF0">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px">
+<span style="display:flex;align-items:center;gap:8px;font-size:14px;line-height:20px;font-weight:500;color:#101828"><span style="width:28px;height:28px;flex:none;border-radius:6px;background:#EFF7F5;box-shadow:inset 0 0 0 1px #D2EBE7;color:#087647;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><path d="M7.5 8h.01"/></svg></span>Discounts &amp; Promotions</span>
+<span style="display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#027A48;font-variant-numeric:tabular-nums">-$96.98<span style="color:#667085;display:flex;transform:rotate(180deg)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;box-shadow:inset 0 1px 0 #EAECF0;font-size:13px;line-height:18px">
+<span style="display:flex;align-items:center;gap:8px;color:#475467"><span style="width:28px;flex:none;display:flex;justify-content:center;color:#667085"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M2 8h20v4H2zM12 8v13M12 8S10.5 3 8 3a2.5 2.5 0 0 0 0 5M12 8s1.5-5 4-5a2.5 2.5 0 0 1 0 5"/></svg></span>Free Gift (2)</span>
+<span style="color:#344054;font-weight:500;font-variant-numeric:tabular-nums">-$96.98</span></div></div>
+<div style="display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:20px"><span style="color:#475467;font-weight:400">Shipping &amp; Handling (Free Standard Shipping - Free Standard Shipping)</span><span style="color:#101828;font-weight:500;font-variant-numeric:tabular-nums;text-align:right">$0.00</span></div>
+<div style="display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:20px"><span style="color:#027A48;font-weight:400">Total Savings</span><span style="color:#027A48;font-weight:500;font-variant-numeric:tabular-nums;text-align:right">-$96.98</span></div>
+<div style="padding-top:12px;box-shadow:inset 0 1px 0 #EAECF0"><div style="display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:20px"><span style="color:#101828;font-weight:700">Grand Total</span><span style="color:#101828;font-weight:700;font-variant-numeric:tabular-nums;text-align:right">$387.92</span></div></div>
+<div style="display:flex;gap:8px"><input aria-label="Discount code" placeholder="Enter discount code" style="flex:1;min-width:0;height:44px;box-sizing:border-box;padding:0 12px;border:0;border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;font:400 14px Roboto,sans-serif;outline:0">
+<button style="flex:none;height:44px;padding:0 18px;border:0;border-radius:8px;background:#EDF2FB;color:#3563AE;font:500 14px Roboto,sans-serif">Apply</button></div>
+<a href="Checkout.html" style="text-decoration:none;height:44px;border-radius:8px;background:#3563AE;color:#fff;font-weight:500;font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px;box-sizing:border-box;">Proceed to Checkout</a>
+<div style="display:flex;flex-direction:column;gap:6px;padding-top:12px;box-shadow:inset 0 1px 0 #EAECF0;font-size:12px;line-height:18px;color:#475467">
+<span style="display:flex;align-items:center;gap:6px"><span style="color:#3563AE;display:flex"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg></span>(800) 621-2178</span>
+<span style="display:flex;align-items:center;gap:6px"><span style="color:#3563AE;display:flex"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>customerservice@safcodental.com</span></div>
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:13px;line-height:18px;font-weight:700">We Accept</span>
+<div style="display:flex;gap:8px"><div data-picture-slot="contain" style="width:44px;height:28px;border-radius:4px;box-shadow:inset 0 0 0 1px #EAECF0;background:#fff"></div><div data-picture-slot="contain" style="width:44px;height:28px;border-radius:4px;box-shadow:inset 0 0 0 1px #EAECF0;background:#fff"></div><div data-picture-slot="contain" style="width:44px;height:28px;border-radius:4px;box-shadow:inset 0 0 0 1px #EAECF0;background:#fff"></div><div data-picture-slot="contain" style="width:44px;height:28px;border-radius:4px;box-shadow:inset 0 0 0 1px #EAECF0;background:#fff"></div></div></div>
+<div style="display:flex;gap:8px;align-items:flex-start"><span style="color:#344054;flex:none;display:flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+<div style="display:flex;flex-direction:column"><span style="font-size:13px;line-height:18px;font-weight:700">Secure Checkout</span>
+<span style="font-size:12px;line-height:17px;color:#475467">Ensuring your financial and personal details are secure during every transaction.</span></div></div>
+</section>
+<section style="padding:4px 16px 24px;display:flex;flex-direction:column;gap:10px">
+<a href="Catalog.html" style="text-decoration:none;color:#101828;border-radius:8px;overflow:hidden;box-shadow:inset 0 0 0 1px #EAECF0;background:#fff;display:flex;flex-direction:column">
+<div data-picture-slot="contain" style="width:100%;height:132px;background:#F2F4F7;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px;color:#475467;box-sizing:border-box">Promotional banner</div>
+<span style="padding:14px;display:flex;flex-direction:column;gap:6px">
+<span style="font:700 19px/25px Roboto,sans-serif">Light Up Your Restorative Savings!</span>
+<span style="font-size:13px;line-height:19px;color:#344054">Buy/Get offers &amp; Special Discounts on Restoratives and Curing lights.</span>
+<span style="font-size:13px;line-height:19px;font-weight:700;color:#3563AE">Bright Deals All December Long!</span>
+<span style="margin-top:6px;align-self:flex-start;height:40px;padding:0 18px;border-radius:8px;background:#3563AE;color:#fff;font-weight:500;font-size:14px;display:flex;align-items:center">Shop Now</span>
+<span style="font-size:12px;line-height:18px;color:#B42318;margin-top:2px">Offer Ends December 31, 2026</span></span></a>
+<div style="display:flex;justify-content:center;gap:6px"><span style="width:8px;height:8px;border-radius:4px;background:#3563AE"></span><span style="width:8px;height:8px;border-radius:4px;background:#D0D5DD"></span><span style="width:8px;height:8px;border-radius:4px;background:#D0D5DD"></span></div></section>
+<footer style="padding:16px;background:#F9FAFB;box-shadow:inset 0 1px 0 #EAECF0;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;line-height:18px">
+<a href="PrivacyPolicy.html" style="color:#3563AE;text-decoration:none">Privacy Policy</a>
+<a href="PrivacyPolicy.html" style="color:#3563AE;text-decoration:none">Do Not Sell My Personal Information</a>
+<a href="TermsOfSale.html" style="color:#3563AE;text-decoration:none">Terms of Sale</a>
+<a href="EmailPrefs.html" style="color:#3563AE;text-decoration:none">Email Preferences</a></div>
+<span style="font-size:11px;line-height:16px;color:#667085">&#169; 2026 Safco Dental Supply LLC. All Rights Reserved.</span></footer>
+</div><div style="display:flex;align-items:center;gap:10px;padding:10px 16px;background:#fff;box-shadow:inset 0 1px 0 #EAECF0,0 -4px 10px -2px rgba(16,24,40,.08);flex:none">
+<div style="display:flex;flex-direction:column;flex:none"><span style="font-size:11px;line-height:15px;color:#475467">Grand Total</span>
+<span style="font-size:18px;line-height:22px;font-weight:700;font-variant-numeric:tabular-nums">$387.92</span></div>
+<a href="Checkout.html" style="flex:1;text-decoration:none;height:48px;border-radius:8px;background:#3563AE;color:#fff;font-weight:500;font-size:15px;display:flex;align-items:center;justify-content:center">Proceed to Checkout</a></div><nav aria-label="Main" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));height:64px;box-shadow:inset 0 1px 0 #EAECF0,0 -4px 8px -2px rgba(16,24,40,.06);background:#fff;flex:none">
+<a href="Main.html" style="text-decoration:none;color:#475467;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;font-weight:500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v10h14V10"/></svg>Home</a>
+<a href="Menu.html" style="text-decoration:none;color:#3563AE;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;font-weight:700"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Shop</a>
+<a href="QuickOrder.html" style="text-decoration:none;color:#475467;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;font-weight:500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>Quick order</a>
+<a href="Search.html" style="text-decoration:none;color:#475467;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;font-weight:500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search</a>
+<a href="Account.html" style="text-decoration:none;color:#475467;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;font-weight:500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Account</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":2040}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
